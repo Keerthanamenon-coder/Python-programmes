@@ -1,0 +1,41 @@
+#CALCULATOR
+
+#POINTS EARNED BY TEAMS
+
+team1=60
+team2=90
+team3=80
+team4=50
+team5=100
+total=team1+team2+team3+team4+team5
+average=total/5
+print(" The Total= ",total)
+print("Average of each team= ",average)
+
+#STAR POINTS
+stars_per_point=2
+number_of_stars=2*total
+print(" The number of stars obtained= ",number_of_stars)
+
+#PRINTING WITH FLOOR DIVISION
+boxes=number_of_stars//25
+leftover=number_of_stars%25
+print("The Number Of Boxes Packed= ",boxes)
+print("The Number Of Stars Leftover= ",leftover)
+
+#COMPARING WITH LAST WEEK
+lastweek=300
+print("Is it better than last week?  ",total>lastweek)
+print("Is it the same as last week?  ",total==lastweek)
+print("Is it atleast as good?,total>=lastweek)
+
+#USING OPERATORS FOR CHALLENGES
+total+=30
+print("The total after bonus is= ",total)
+total-=15
+print("the total after negative points= ",total)
+
+#FINAL STARS
+number_of_stars=2*total
+boxes=number_of_stars//25
+
